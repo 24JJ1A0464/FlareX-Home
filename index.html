@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FlareX | Forest Fire Defense Grid</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #0f0f0f; color: white; text-align: center; }
+        .hero { 
+            height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1497911270199-1c552ee64aa4?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover; 
+            background-position: center;
+        }
+        h1 { font-size: 4rem; margin-bottom: 0px; background: -webkit-linear-gradient(#ff512f, #dd2476); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        p { font-size: 1.5rem; color: #ccc; max-width: 700px; line-height: 1.6; margin-top: 10px; }
+        .btn-launch {
+            background: #ff4d4d; color: white; padding: 18px 40px; font-size: 1.3rem; 
+            text-decoration: none; border-radius: 50px; font-weight: bold; margin-top: 30px; 
+            transition: all 0.3s; box-shadow: 0 0 20px rgba(255, 77, 77, 0.4);
+        }
+        .btn-launch:hover { transform: scale(1.05); background: #ff1a1a; box-shadow: 0 0 40px rgba(255, 77, 77, 0.8); }
+        .features { display: flex; gap: 20px; margin-top: 40px; }
+        .feature-card { background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; backdrop-filter: blur(5px); }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>FLAREX SYSTEM</h1>
+        <p>An autonomous, IoT-based monitoring grid designed to detect forest fires in real-time using LoRaWAN technology.</p>
+        
+        <div class="features">
+            <div class="feature-card">📡 LoRa Long Range</div>
+            <div class="feature-card">🔥 Thermal Detection</div>
+            <div class="feature-card">☁️ Cloud Sync</div>
+        </div>
+
+        <a href="https://flarex-live-monitor.onrender.com/dashboard" class="btn-launch">🚀 LAUNCH LIVE DASHBOARD</a>
+        
+        <br><br>
+        <p style="font-size: 0.9rem; color: #666;">CMR Hackfest 3.0 Project</p>
+    </div>
+
+</body>
+</html>
